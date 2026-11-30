@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-tts-plugin-browser"
+version = "0.1.0a1"
+description = "OpenVoiceOS TTS plugin: the browser's own voices (Web Speech API, speechSynthesis)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "tts", "text-to-speech", "browser", "web-speech-api", "speechsynthesis", "pyodide", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Environment :: WebAssembly :: Emscripten",
+]
+dependencies = [
+    "ovos-plugin-manager>=0.0.26",
+    "ovos-utils>=0.0.38",
+    "ovos-config>=0.0.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-tts-plugin-browser"
+Issues = "https://github.com/emkay-voice/ovos-tts-plugin-browser/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."opm.tts"]
+ovos-tts-plugin-browser = "ovos_tts_plugin_browser:BrowserTTS"
+
+[tool.setuptools]
+packages = ["ovos_tts_plugin_browser"]
