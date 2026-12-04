@@ -1,4 +1,4 @@
-# ovos-tts-plugin-browser
+# <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-tts-plugin-browser
 
 An [OpenVoiceOS](https://openvoiceos.org) text-to-speech plugin that uses the
 **browser's own voices** (the Web Speech API, `speechSynthesis`): the voices
